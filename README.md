@@ -1,14 +1,9 @@
-# sachin.kadam.portfolio
+# Sachin Kadam | Executive Engineering & AI Leadership Portfolio V3
 
-Static portfolio for Sachin S Kadam. No build or dependencies required.
+Static GitHub Pages website. No build or dependencies required.
 
-## Deploy
-1. Extract the ZIP. Create or use the repository `sachin.kadam.portfolio` under `sachink2000`.
-2. Copy the extracted contents (including `.nojekyll`) into the repository root.
-3. Commit and push to `main`.
-4. In GitHub Settings > Pages, choose Deploy from a branch, main, / (root), then Save.
-5. Expected URL: https://sachink2000.github.io/sachin.kadam.portfolio/
+1. Extract the ZIP. Upload all HTML files to the root of sachink2000/sachin.kadam.portfolio and replace the assets folder contents, preserving paths.
+2. Commit to main. Keep Settings > Pages > Deploy from a branch > main > / (root).
+3. Check Actions for deployment success and refresh the site.
 
-Preview locally with `python -m http.server 8000` from the extracted folder, then open http://localhost:8000.
-
-Public repositories load via the unauthenticated GitHub API, subject to network availability and rate limits. Private repositories are never fetched. Case study diagrams are conceptual. Metrics are résumé-reported. The original résumé includes personal contact details; review before publishing.
+The résumé is public when deployed; review contact information before publishing. Technology icons use Simple Icons CDN and retain text labels. GitHub repositories are loaded from the public API; no token is required. Conceptual architecture diagrams are not client deployment diagrams. Credential verification URLs and employer logo assets are not supplied. Actual employment titles are preserved; homepage headline is professional positioning.
